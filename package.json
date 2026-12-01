@@ -1,0 +1,34 @@
+{
+  "name": "torus-loom",
+  "version": "1.0.1",
+  "description": "Canvas 2D motion visualization with synthetic corpus data and frame-by-frame export.",
+  "homepage": "https://asklingshu.github.io/torus-loom/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AskLingShu/torus-loom.git"
+  },
+  "keywords": [
+    "canvas",
+    "canvas-2d",
+    "motion-graphics",
+    "generative-art",
+    "data-visualization",
+    "playwright",
+    "ffmpeg"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "stills": "node scripts/export.mjs stills 0.5,2.0,5.0,12.0,22.0,30.5 preview-grid --cols 3",
+    "export": "node scripts/export.mjs video --ar 16x9 --fps 60",
+    "export:portrait": "node scripts/export.mjs video --ar 9x16 --fps 60",
+    "cover": "node scripts/cover.mjs --styles A,B,C --ar 16x9,3x4",
+    "test": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
